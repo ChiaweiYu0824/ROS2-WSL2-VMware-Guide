@@ -9,7 +9,7 @@
 
 | File | Size | Download |
 | --- | --- | --- |
-| `Ubuntu22.04_ROS2_Humble.7z` | 1.24 GB | [Download (Google Drive)](https://drive.google.com/file/d/1KTIYJ3BV0geFnNkA8AniKyC0EHa4ahFw/view) |
+| `Ubuntu22.04_ROS2_Humble.7z` | 1.16 GB | [Download (Google Drive)](https://drive.google.com/file/d/1KTIYJ3BV0geFnNkA8AniKyC0EHa4ahFw/view) |
 
 Extract the archive to obtain `Ubuntu22.04_ROS2_Humble.tar`. Google Drive may ask for download confirmation because of the file size.
 
