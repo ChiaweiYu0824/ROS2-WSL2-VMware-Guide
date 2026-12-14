@@ -1,1 +1,41 @@
-# ROS2-WSL2-VMware-Guide
+# ROS2 WSL2 / VMware Guide
+
+Ubuntu 22.04 environments with ROS 2 Humble preinstalled for x86-64 Windows PCs.
+
+## Getting Started
+
+Choose the environment that works best for your PC.
+
+| WSL2 | VMware |
+| :---: | :---: |
+| <img src="./images/WSL2/vscode-wsl-connected.png" width="440" alt="VS Code connected to WSL2"> | <img src="./images/VMware/vmware-desktop.png" width="440" alt="Ubuntu desktop in VMware"> |
+| VS Code connected to WSL2 | Full Ubuntu desktop in VMware |
+| **[Get Started](./WSL2/README.md)** | **[Get Started](./VMware/README.md)** |
+
+## Comparison
+
+| Feature | WSL2 | VMware |
+| :--- | :--- | :--- |
+| Download Size | 1.24 GB | 7.27 GB |
+| Environment | Linux terminal and GUI apps (WSLg) | Full Ubuntu desktop |
+| Resource Usage | Generally lighter | Generally higher |
+| GPU Support | GPU acceleration (CUDA / GPU-PV) | Virtual 3D acceleration |
+| Networking | NAT / Mirrored | NAT / Bridged |
+| Best For | ROS 2 development and simulation | Desktop use and robot hardware integration |
+
+Both support ROS 2 simulation and physical robot communication with appropriate network and DDS configuration. Mirrored networking requires Windows 11 22H2 or later.
+
+## Included Software
+
+- Ubuntu 22.04 LTS
+- ROS 2 Humble
+- Gazebo Classic 11
+- RViz2
+- Cyclone DDS
+- SLAM Toolbox and ROS 2 development tools (availability may vary by image)
+
+Nav2, Cartographer, and AMR-specific packages may require separate installation.
+
+## AMR Simulation
+
+For robot simulation, mapping, and navigation, see [AMR Navigation Module Simulation](https://github.com/ChiaweiYu0824/AMR-Navigation-Module-Simulation).
