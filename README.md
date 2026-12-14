@@ -16,7 +16,7 @@ Choose the environment that works best for your PC.
 
 | Feature | WSL2 | VMware |
 | :--- | :--- | :--- |
-| Download Size | 1.24 GB | 7.27 GB |
+| Download Size | 1.16 GB | 6.90 GB |
 | Environment | Linux terminal and GUI apps (WSLg) | Full Ubuntu desktop |
 | Resource Usage | Generally lighter | Generally higher |
 | GPU Support | GPU acceleration (CUDA / GPU-PV) | Virtual 3D acceleration |
