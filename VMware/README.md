@@ -10,8 +10,8 @@
 
 | File | Size | Download |
 | --- | --- | --- |
-| `VMware-workstation-full-17.6.4-24832109.exe` | 425 MB | [Download (Google Drive)](https://drive.google.com/file/d/1NR0A3gZtOnbJHnAthPWDiT-0LZCVmV0t/view) |
-| `Ubuntu22.04_ROS2_Humble.7z` | 7.27 GB | [Download (Google Drive)](https://drive.google.com/file/d/1FE-lgcDpq2OZMNsEOrMZdjRZVTy5lU1r/view) |
+| `VMware-workstation-full-17.6.4-24832109.exe` | 405 MB | [Download (Google Drive)](https://drive.google.com/file/d/1NR0A3gZtOnbJHnAthPWDiT-0LZCVmV0t/view) |
+| `Ubuntu22.04_ROS2_Humble.7z` | 6.90 GB GB | [Download (Google Drive)](https://drive.google.com/file/d/1FE-lgcDpq2OZMNsEOrMZdjRZVTy5lU1r/view) |
 
 ## 2. Install VMware
 
