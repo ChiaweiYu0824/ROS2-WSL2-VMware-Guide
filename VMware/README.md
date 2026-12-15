@@ -79,7 +79,7 @@ The Ubuntu desktop should appear after booting.
 
 ![Ubuntu desktop](../images/VMware/vmware-desktop.png)
 
-The Linux username is `ros`. If a login prompt appears, obtain the image password from the maintainer. Change it after signing in with `passwd`.
+The Linux username is `ros`. Use the default credentials listed in the main README. Change the default password using `passwd`.
 
 Open a terminal (`Ctrl+Alt+T`) and build the ROS 2 workspace:
 
