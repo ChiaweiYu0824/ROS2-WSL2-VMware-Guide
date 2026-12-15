@@ -11,7 +11,7 @@
 | File | Size | Download |
 | --- | --- | --- |
 | `VMware-workstation-full-17.6.4-24832109.exe` | 405 MB | [Download (Google Drive)](https://drive.google.com/file/d/1NR0A3gZtOnbJHnAthPWDiT-0LZCVmV0t/view) |
-| `Ubuntu22.04_ROS2_Humble.7z` | 6.90 GB GB | [Download (Google Drive)](https://drive.google.com/file/d/1FE-lgcDpq2OZMNsEOrMZdjRZVTy5lU1r/view) |
+| `Ubuntu22.04_ROS2_Humble.7z` | 6.90 GB | [Download (Google Drive)](https://drive.google.com/file/d/1FE-lgcDpq2OZMNsEOrMZdjRZVTy5lU1r/view) |
 
 ## 2. Install VMware
 
@@ -80,6 +80,14 @@ The Ubuntu desktop should appear after booting.
 ![Ubuntu desktop](../images/VMware/vmware-desktop.png)
 
 The Linux username is `ros`. If a login prompt appears, obtain the image password from the maintainer. Change it after signing in with `passwd`.
+
+Open a terminal (`Ctrl+Alt+T`) and build the ROS 2 workspace:
+
+```bash
+cd ~/ros2_ws
+colcon build
+source install/setup.bash
+```
 
 ## 6. Network Configuration (Optional)
 
