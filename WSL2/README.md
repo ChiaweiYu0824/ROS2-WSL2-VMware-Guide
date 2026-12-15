@@ -81,7 +81,9 @@ ls -la ~/ros2_ws/src
 
 ![Verify ROS 2](../images/WSL2/verify-ros.png)
 
-The expected user is `ros` and the ROS distribution is `humble`. The workspace may contain `ros_tutorials`; install the AMR packages separately.
+The Linux username is `ros`. Use the default credentials listed in the main README. Change the default password using `passwd`.
+
+The ROS distribution is `humble`. The workspace may contain `ros_tutorials`; install the AMR packages separately.
 
 Build the ROS 2 workspace:
 
