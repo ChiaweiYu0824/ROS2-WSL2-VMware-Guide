@@ -83,6 +83,14 @@ ls -la ~/ros2_ws/src
 
 The expected user is `ros` and the ROS distribution is `humble`. The workspace may contain `ros_tutorials`; install the AMR packages separately.
 
+Build the ROS 2 workspace:
+
+```bash
+cd ~/ros2_ws
+colcon build
+source install/setup.bash
+```
+
 Use `exit` to leave an Ubuntu shell. To stop all WSL distributions, save your work first and run `wsl --shutdown` in PowerShell.
 
 ## 5. WSL2 Network Configuration
