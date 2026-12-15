@@ -18,10 +18,10 @@ Both WSL2 and VMware use the same default login credentials.
 
 | Item | Value |
 | :--- | :--- |
-| Username | `amr` |
+| Username | `ros` |
 | Password | `password` |
 | Hostname | `PC` |
-| Terminal | `amr@PC` |
+| Terminal | `ros@PC` |
 
 The default password is also used for `sudo`.
 
