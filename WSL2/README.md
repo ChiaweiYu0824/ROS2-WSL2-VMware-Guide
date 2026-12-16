@@ -31,7 +31,6 @@ Restart Windows if prompted. If WSL2 is already installed, skip the installation
 wsl --update
 wsl --status
 wsl --version
-wsl -l -v
 ```
 
 ![Check WSL status](../images/WSL2/wsl-status.png)
