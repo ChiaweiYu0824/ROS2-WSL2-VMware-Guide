@@ -12,6 +12,12 @@ Choose the environment that works best for your PC.
 | VS Code connected to WSL2 | Full Ubuntu desktop in VMware |
 | **[Get Started](./WSL2/README.md)** | **[Get Started](./VMware/README.md)** |
 
+## System Requirements
+
+- Windows 11 (x86-64)
+- Hardware virtualization enabled
+- Host RAM: 8 GB or more (16 GB recommended for simulation)
+
 ## Default Login
 
 Both WSL2 and VMware use the same default login credentials.
