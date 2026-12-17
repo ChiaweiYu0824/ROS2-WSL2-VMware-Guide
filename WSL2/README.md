@@ -72,7 +72,6 @@ wsl -d Ubuntu-22.04
 In Ubuntu:
 
 ```bash
-cd ~
 whoami
 echo $ROS_DISTRO
 ls -la ~/ros2_ws/src
